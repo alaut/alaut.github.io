@@ -1,0 +1,53 @@
+:root { color-scheme: light dark; --bg: light-dark(#fff, #11110f); --ink: light-dark(#191815, #f0eee8); --mut: light-dark(#5f5c55, #a9a59b); --line: light-dark(#dedbd3, #35332e); --cu: light-dark(#a8481c, #f0905c); --blue: light-dark(#1d5b8f, #7dbbea); --tint: light-dark(#f8e9e0, #2b1a11) }
+* { box-sizing: border-box; min-width: 0 }
+html { scroll-behavior: smooth }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 "Hanken Grotesk", system-ui, sans-serif; overflow-x: clip }
+a { color: var(--cu); text-underline-offset: 3px }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 0 }
+h2 { font-size: 28px; margin: 48px 0 12px }
+h3 { font-size: 19px; margin: 28px 0 6px }
+.bar, main { max-width: 1080px; margin: auto; padding: 0 20px }
+.bar { display: flex; flex-wrap: wrap; gap: 4px 20px; justify-content: space-between; padding-block: 14px }
+.bar a { display: inline-block; padding: 8px 0; color: var(--ink); text-decoration: none }
+.bar a:hover { text-decoration: underline }
+.bar nav { display: flex; gap: 20px }
+.name { font-weight: 700 }
+footer.bar { margin-top: 64px; border-top: 1px solid var(--line) }
+
+.hero { display: grid; grid-template-columns: 1fr minmax(0, 440px); gap: 40px; align-items: center; padding: 24px 0 32px }
+.hero p { font-size: 20px; color: var(--mut); margin: 12px 0 0 }
+.hero figure { margin: 0 }
+.hero canvas { width: 100%; aspect-ratio: 1; display: block }
+figcaption { font-size: 14px; color: var(--mut); text-align: center; margin-top: 8px }
+.list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px }
+.list li { border-top: 1px solid var(--line); padding: 14px 0 }
+.list a { font-weight: 600; font-size: 19px }
+.list p { margin: 4px 0 0; color: var(--mut) }
+
+article { max-width: 760px; margin: auto; padding-top: 24px }
+article img { max-width: 100%; height: auto; display: block; margin: 24px auto; background: #fff; padding: 8px }
+.meta { color: var(--mut); margin: 10px 0 28px }
+.katex-display { overflow: auto hidden; padding: 4px 0 }
+details { border: 1px solid var(--line); padding: 8px 14px; margin: 16px 0 }
+summary { cursor: pointer; font-weight: 600; padding: 6px 0 }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin: 20px 0 }
+th, td { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: right }
+th:first-child, td:first-child { text-align: left }
+pre { overflow-x: auto }
+
+.dca { margin: 24px 0; background: var(--tint); padding: 16px }
+.dca .k { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 10px }
+.dca .k span { display: block; font-size: 14px; color: var(--mut) }
+.dca .k b { font-size: clamp(16px, 4.4vw, 28px); line-height: 1.15; font-variant-numeric: tabular-nums }
+.dca canvas { display: block; width: 100%; height: 380px; margin: 12px 0; touch-action: pan-y }
+.dca .c { display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+.dca button, .dca input[type=number] { font: 600 16px "Hanken Grotesk", system-ui; min-height: 44px; padding: 0 14px; border: 1.5px solid var(--ink); background: var(--bg); color: var(--ink) }
+.dca button { cursor: pointer }
+.dca button[aria-pressed=true] { background: var(--ink); color: var(--bg) }
+.dca input[type=number] { width: 104px }
+.dca input[type=range] { flex: 1 1 160px; height: 44px; accent-color: var(--cu) }
+@media (max-width: 720px) { .hero, .list { grid-template-columns: minmax(0, 1fr) } .hero { gap: 24px } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+@media (max-width: 720px) { article table { display: block; overflow-x: auto } }
