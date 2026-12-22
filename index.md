@@ -21,7 +21,7 @@ title: Home
 
 <h2 id="notes">Notes</h2>
 <ul class="list">
-{% for item in site.notes %}  <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+{% for item in site.notes %}{% if item.url contains 'yolo' %}{% continue %}{% endif %}  <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
 {% endfor %}</ul>
 
 <script src="{{ '/assets/mode.js' | relative_url }}"></script>

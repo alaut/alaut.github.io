@@ -4,7 +4,7 @@ title: Daily Leverage and Dollar-Cost Averaging
 description: Growth of a daily-reset leveraged fund, with a $1,000/month UPRO simulation since 2005
 author: Alexander Laut
 date: December 22, 2026
-permalink: leverage
+permalink: yolo
 ---
 
 UPRO targets three times the *daily* return of the S&P 500. Over longer spans its return depends on the index's variance as well as its growth. This note derives that dependence, then applies it to a fixed monthly investment since 2005.
