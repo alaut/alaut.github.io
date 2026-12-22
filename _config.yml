@@ -6,10 +6,6 @@ github_username:  alaut
 instagram_username: lautalexander
 linkedin_username: alaut
 
-theme: minima
-
-# markdown: GFM
-
 collections:
   notes:
     output: true
